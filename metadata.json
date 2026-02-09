@@ -1,0 +1,9 @@
+{
+  "name": "Build-Estimates AI ",
+  "description": "AI-powered construction estimator with material breakdown previews and cost analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
